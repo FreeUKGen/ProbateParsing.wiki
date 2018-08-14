@@ -27,7 +27,7 @@ In [phase 2](https://github.com/FreeUKGen/ProbateParsing/wiki/2.-Optical-Charact
 ### Named Entity Recognition using Language Processing
 In [phase 3](https://github.com/FreeUKGen/ProbateParsing/wiki/3.-Named-Entity-Recognition), one of the most challenging parts of the project involves extracting meaningful information from the text generated in Phase 2. For the algorithm to extract particular fields like name, relationships, and occupation, it must “learn” the semantics of each probate entry. Methods that tackle such problems form an integral part of Information Extraction called Named Entity Recognition. The model will be a continually learning model, that improves itself with every data item that is added into the database. For an organization that makes use of millions of data records, such a solution would not only prove to automate a great deal of data curation but also prove to be computationally more powerful. 
 
-### 4. Database Seeding based on the entities generated
+### Database Seeding based on the entities generated
 In [phase 4](https://github.com/FreeUKGen/ProbateParsing/wiki/4.-Database-Seeding), based on the entities generated in phase 3 for each probate record, the database is populated with the same values.  
 
 
