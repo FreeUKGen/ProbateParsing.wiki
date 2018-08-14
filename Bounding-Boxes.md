@@ -13,4 +13,4 @@ Using the hOCR output we will be able to determine the coordinates of the beginn
 3. Since the hOCR output is very volatile, we may not get one entry per image always. Some more rounds on the same image may be needed, or manual cropping.
 
 ## Implementation
-To take a look at the implemenation code, usage and output sample, click here. 
+To take a look at the implemenation code, usage and output sample, click [here](https://github.com/FreeUKGen/ProbateParsing/tree/master/Bounding_Boxes). 
