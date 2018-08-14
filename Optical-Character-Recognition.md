@@ -29,4 +29,4 @@ GARRETT Peggy. Effects under £600. 22 August. The Will of Peggy Garrett late of
 1. OCR output depends on each image. Since the image is not perfectly processed to remove any noise, a few stray characters may be added and some characters may be misjudged during OCR.
 
 ## Implementation
-To take a look at the implemenation code, usage and output sample, click here.
+To take a look at the implementation code, usage and output sample, click [here](https://github.com/FreeUKGen/ProbateParsing/tree/master/OCR).
