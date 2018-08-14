@@ -34,4 +34,4 @@ On doing an implementation of the SpaCy’s inbuilt pre-trained NER model - the 
 ![Basic NER](https://i.imgur.com/m0LAExZ.png)
 
 ## Implementation
-To take a look at the implemenation code, usage and output sample, click here.
+To take a look at the implemenation code, usage and output sample, click [here](https://github.com/FreeUKGen/ProbateParsing/tree/master/NER).
