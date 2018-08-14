@@ -1,6 +1,7 @@
 # Free UK Genealogy - Google Summer of Code 2018
 To view all the projects being undertaken by Free UK Genealogy in GSoC 2018, click [here](https://summerofcode.withgoogle.com/organizations/5629211344109568/).
 
+## Probate Parsing
 ## Aim
 Free UK Genealogy aims to launch a new project to expose genealogical information from wills and probate books. These books record the date and location of people's deaths, their occupations, and often the same information about the family members that executed the wills.
 
